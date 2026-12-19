@@ -101,3 +101,7 @@
   <br>
   <sub><i>from one home to another</i></sub>
 </p>
+
+<br>
+
+<p align="center"><sub>示例代码（<a href="examples/">examples/</a>）用 <a href="examples/LICENSE">MIT 许可</a>；文字、手册和插画 © 知一澜，转载请先问。</sub></p>
