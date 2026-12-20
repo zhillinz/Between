@@ -11,6 +11,8 @@
   <a href="GUIDE.md#给自建人家照着装">自建人家照着装</a>
   &nbsp;·&nbsp;
   <a href="Between-家与家之间.pdf">PDF 手册</a>
+  &nbsp;·&nbsp;
+  <a href="Between-使用手册.pdf">PDF 使用手册</a>
 </p>
 
 <br>
